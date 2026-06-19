@@ -1,0 +1,35 @@
+@media (max-width: 767.98px) {
+  .our-team .row {
+    justify-content: center;
+  }
+
+  .our-team .col-md-6 {
+    display: flex;
+    justify-content: center;
+  }
+
+  .player-card {
+    width: 80vw;
+    max-width: 320px;
+    height: 50vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .player-card {
+    width: 90vw;
+    height: 45vh;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-policy {
+    justify-content: center;
+  }
+}

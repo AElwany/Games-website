@@ -1,0 +1,5 @@
+  --primary-green: #cbfe1c;
+  --dim-green: #a2cf1b;
+  --light-green: #26e170;
+  --contact-bg: #0e141f;
+  --black-ob: #000000;
